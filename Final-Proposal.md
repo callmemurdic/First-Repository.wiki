@@ -1,0 +1,9 @@
+Final Project Proposal
+
+	My final project for Physical Computing will involve a pulse sensor and an FSR sensor. The general concept is to scroll through a series of videos, forcing the user to monitor their breath and control their touch in order to initiate video content, fast forward through a set of videos, skip them entirely, or manipulate them. I will do this by translating arduino sensor data into TouchDesigner.
+
+The pulse sensor will receive data by controlling the users breath, forcing their blood pressure to be read at lower values, forcing people to be conscious of taking deep, meditative breaths in order to alter video content. The FSR values will also force people to be conscious of the amount of pressure they apply to their sensor with their fingers.
+
+	The physical presentation would consist of me projecting this series of video content into fog, using a setup similar to this: https://www.youtube.com/watch?v=irAyceTe_4Q
+
+The user will be sat in front of the fog with an FSR and pulse sensor on separate sides of the chair, placed within arms reach, potentially attached to the arm handles of the chair or with the wires of the sensor wrapped around dowels. LED’s and acrylic blocks will be used to indicate which side (or sensor) is being read. The acrylic block concept refers back to my midterm, with acrylic blocks representing crystals because of how they reflect light, and also taking them concept of crystal technology powering highly advanced technology (in this case, a hologram). The visuals will consist of video content ranging from occult knowledge, spirituality, philosophy, aliens/ancient human history, and conspiracy theories.
