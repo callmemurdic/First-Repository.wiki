@@ -1,3 +1,5 @@
+This installation includes crystals placed in a jewelry box. The user is intended to put his or her hands above the crystals, which is also in the range of the gesture sensor. The gesture sensor triggers various audios and LEDs, which light the inside of the box up in various areas. The user must find the correct range to hold their hand in order to keep certain audio files playing. When the hand is removed the audio file starts over and the user must find the data input range again.
+
 [Interaction Video](https://youtu.be/Af7F9UEEPJ0)
 
 [Pic1](https://ibb.co/dfuZ2H)
