@@ -5,3 +5,4 @@ An outline of a hand projected onto the table indicates the user where they need
 [Picture1](https://ibb.co/fh4dfd) 
 [Picture2](https://ibb.co/gZxaRJ)
 
+[Video](https://youtu.be/zbBozqmtMcY)
