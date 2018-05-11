@@ -2,5 +2,6 @@ The name of my final project for Physical Computing is called "Creator's Engine"
 
 An outline of a hand projected onto the table indicates the user where they need to place their hand in order to interact with the piece. One their hand is in place the pulse sensor is wrapped around either the middle of ring finger while the FSR gets initiated with the index finger.
 
-[Picture1](https://ibb.co/fh4dfd)
+[Picture1](https://ibb.co/fh4dfd) 
+[Picture2](https://ibb.co/gZxaRJ)
 
